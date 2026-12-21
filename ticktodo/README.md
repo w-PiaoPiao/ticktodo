@@ -114,3 +114,11 @@ UI 文案通过 `gen-l10n` 管理（`lib/l10n/app_zh.arb` 中文模板 + `app_en
 - 语言跟随系统；`TickTodoApp(locale: ...)` 可强制（测试用）
 - 通知频道文案在 `main.dart` 中按系统语言注入 `NotificationService`；未注入时回退中文
 - 模型层数据语义（`TaskPriority.label`、`FilterDateMode.label`、快速添加解析语法）保持中文，UI 显示层通过 l10n 映射
+
+---
+
+## 许可证
+
+本项目采用 [MITNC-1.0（MIT + NO CLAUDE License）](../LICENSE) 发布，详见仓库根目录的 [LICENSE](../LICENSE)。
+
+Copyright (c) 2026 w-PiaoPiao
