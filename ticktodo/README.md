@@ -119,6 +119,6 @@ UI 文案通过 `gen-l10n` 管理（`lib/l10n/app_zh.arb` 中文模板 + `app_en
 
 ## 许可证
 
-本项目采用 [MITNC-1.0（MIT + NO CLAUDE License）](../LICENSE) 发布，详见仓库根目录的 [LICENSE](../LICENSE)。
+本项目采用 [MITNC-1.1（MIT + No Capture License）](../LICENSE) 发布，详见仓库根目录的 [LICENSE](../LICENSE)。
 
 Copyright (c) 2026 w-PiaoPiao
